@@ -55,7 +55,7 @@ You need Python 3 installed. Check with `python --version` (or `python3 --versio
 
 | Day | Date | Topic |
 |---|---|---|
-| 1 | | |
+| 1 | 19 DEC 2026 | Setup and first program |
 
 ## Found a mistake?
 I'm learning too. If you spot an error in my notes or code, please open an issue or a pull request.
