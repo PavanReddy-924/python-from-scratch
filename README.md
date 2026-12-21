@@ -15,7 +15,7 @@ Freshers and beginners who want to learn Python step by step, with simple explan
 ## Roadmap
 
 - [x] 01 - Setup and first program
-- [ ] 02 - Variables and data types
+- [x] 02 - Variables and data types
 - [ ] 03 - Operators and user input
 - [ ] 04 - Conditional statements (`if`, `elif`, `else`)
 - [ ] 05 - Loops (`for`, `while`)
@@ -56,6 +56,8 @@ You need Python 3 installed. Check with `python --version` (or `python3 --versio
 | Day | Date | Topic |
 |---|---|---|
 | 1 | 19 DEC 2026 | Setup and first program |
+| 2 | 21 DEC 2026 | Variables and Datatypes |
+
 
 ## Found a mistake?
 I'm learning too. If you spot an error in my notes or code, please open an issue or a pull request.
