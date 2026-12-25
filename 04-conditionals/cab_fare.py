@@ -5,6 +5,17 @@ distance=int(input("Distance: "))
 pickupAt=int(input("Pickup time: "))
 coupon=input("Coupon: ")
 
+#Terminate if invalid
+# <>.lower() method is used to change the string to lowercase
+if distance<1 or vehicle.lower() not in ("bike","auto","car") or not (0<=pickupAt<=23):
+    if distance<1:
+        print("Invalid distance")
+    if vehicle.lower() not in ("bike","auto","car"):
+        print("Invalid vehicle")
+    if not (0<=pickupAt<=23):
+        print("invalid pickup time")
+    exit()
+
 #Macthing the vehicle
 match vehicle.lower():
     case "bike":
@@ -18,6 +29,7 @@ match vehicle.lower():
         ratePerKM=18
     case _:
         basePrice=0
+
 #Pricing according to distance
 if distance>20:
     distancePrice=5*ratePerKM + (15*ratePerKM)*0.9 + ((distance-20)*ratePerKM)*0.8
@@ -30,6 +42,8 @@ else:
 
 totalFare=basePrice+distancePrice
 lateNight=(23,0,1,2,3,4)
+
+
 #Night surcharge
 if pickupAt in lateNight:
     totalFare*=1.25
@@ -42,20 +56,22 @@ elif coupon=="SAVE10":
 else:
     coupon="Invalid"
 
-if distance<1 or basePrice==0 or not (0<=pickupAt<=23):
-    if distance<1:
-        print("Invalid distance")
-    if basePrice==0:
-        print("Invalid vehicle")
-    if not (0<=pickupAt<=23):
-        print("invalid pickup time")
-else:
-    print("="*25)
-    print("Customer\t:",name )
-    print("Vehicle\t:",vehicle )
-    print("Distance\t:",distance )
-    print("Night ride\t:","Yes" if pickupAt in lateNight else "No")
-    print("Coupon\t:",coupon )
-    print("Final fare\t:",totalFare )
-    print("="*25)
-    
+print("="*9,"CAB RECEIPT","="*9)
+print("Customer    :",name )
+print("Vehicle     :",vehicle )
+print("Distance    :",distance )
+print("Night ride  :","Yes" if pickupAt in lateNight else "No")
+print("Coupon      :",coupon )
+print("Final fare  :",totalFare )
+print("="*31)
+
+
+
+
+"""
+You guys try out the bonus features:
+
+1. Make the coupon check case-insensitive (`save10` should work too).
+2. Add a `is_member` flag and give members free night surcharge.
+
+"""

@@ -17,7 +17,7 @@ Freshers and beginners who want to learn Python step by step, with simple explan
 - [x] 01 - Setup and first program
 - [x] 02 - Variables and data types
 - [x] 03 - Operators and user input
-- [ ] 04 - Conditional statements (`if`, `elif`, `else`)
+- [x] 04 - Conditional statements (`if`, `elif`, `else`)
 - [ ] 05 - Loops (`for`, `while`)
 - [ ] 06 - Lists and tuples
 - [ ] 07 - Sets and dictionaries
@@ -58,6 +58,7 @@ You need Python 3 installed. Check with `python --version` (or `python3 --versio
 | 1 | 19 DEC 2026 | Setup and first program |
 | 2 | 21 DEC 2026 | Variables and Datatypes |
 | 3 | 23 DEC 2026 | Operators and input |
+| 4 | 25 DEC 2026 | Conditionals and Match case |
 
 
 ## Found a mistake?
